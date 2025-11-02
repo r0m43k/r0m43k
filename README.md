@@ -24,7 +24,3 @@
 
 ### 🔗 Contacts
 [Telegram](https://t.me/r0m43k)
-
-<p align="center">
-  <img src="dist/snake.svg" alt="snake" />
-</p>
