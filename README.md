@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=800&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+R0M43K;DevSecOps+%7C+Kali+Linux+%7C+Docker;VPN+research+%26+security+labs" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=800&center=true&vCenter=true&width=700&lines=Hi;VPN+research+%26+security+labs" />
 </p>
 
 <p align="center">
